@@ -386,10 +386,8 @@ flowchart LR
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eman-fatima-web&theme=github_dark" width="32%" alt="most-commit-language"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Eman-fatima-web&theme=github_dark" width="32%" alt="stats"/>
 </p>
-
-<!-- Run the snake workflow once, then remove this line and the closing line.
 <p align="center"><img src="https://raw.githubusercontent.com/Eman-fatima-web/Eman-fatima-web/output/github-snake.svg" width="95%" alt="Contribution snake"/></p>
--->
+
 
 
 <a name="faq"></a>
